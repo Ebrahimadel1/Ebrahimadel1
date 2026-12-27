@@ -28,6 +28,8 @@ I'm a software engineer with a focus on solving business problems through softwa
 | Browser automation | Playwright-based data synchronization and operational tools |
 | Review management | AI-assisted review replies through DeepSeek API, with automated synchronization of customer ratings and comments into Baserow |
 | Multi-tenant ERP SaaS | Go-based business software with PostgreSQL, Docker and workflow integrations |
+| Sports booking platform | React and Supabase application with field booking, account and management interfaces |
+| Learning platform | React and Supabase course discovery, lesson viewing and role-specific dashboard modules |
 | Desktop applications | Electron and React desktop software with local data storage and browser integration |
 | Intelligent assistant | Exploring a self-hosted assistant for task execution and workflow automation — **in development** |
 
