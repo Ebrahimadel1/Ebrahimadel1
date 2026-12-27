@@ -45,6 +45,10 @@ These independent, privacy-safe examples use synthetic data and do not connect t
 | [AI Review Workflow](https://github.com/Ebrahimadel1/ai-review-workflow-demo) | Mock reply provider, approval workflow and repeat-safe simulated synchronization |
 | [Tour Dispatch Lab](https://github.com/Ebrahimadel1/tour-dispatch-report-demo) | Recipient-specific reporting, scheduling logic and simulated delivery |
 | [Filter Transfer Lab](https://github.com/Ebrahimadel1/view-filter-transfer-demo) | Data mapping, allowlisted filter conversion and validation |
+| [La3eb — Football Platform](https://github.com/Ebrahimadel1/la3eb-football-platform-demo) | Football pitches, match reservations, team requests and a simulated owner view |
+| [Athary — Learning Platform](https://github.com/Ebrahimadel1/athary-learning-demo) | Course discovery, lesson progress and simulated certificate verification |
+| [Drift — Media Engine](https://github.com/Ebrahimadel1/drift-media-demo) | Desktop media queue simulation, history and preferences |
+| [NAJM — Football Learning](https://github.com/Ebrahimadel1/najm-learning-demo) | Arabic learning levels, quizzes, points and a simulated parent view |
 
 ## Technical toolkit
 
