@@ -23,6 +23,8 @@ I'm a software engineer with a focus on solving business problems through softwa
 | :--- | :--- |
 | Tourism booking automation | Processing reservations and updates, normalizing data and coordinating operational workflows |
 | Customer communication | Connecting CRM, databases and messaging workflows |
+| Tour operations reporting | Scheduled generation and delivery of trip reports to guides and drivers |
+| Booking synchronization service | Python-based API integrations, data mapping, local state and automated synchronization |
 | Browser automation | Playwright-based data synchronization and operational tools |
 | Review management | AI-assisted review replies through DeepSeek API, with automated synchronization of customer ratings and comments into Baserow |
 | Multi-tenant ERP SaaS | Go-based business software with PostgreSQL, Docker and workflow integrations |
@@ -35,7 +37,7 @@ Some work is private or confidential. Public examples and sanitized case studies
 
 | Category | Technologies |
 | :--- | :--- |
-| Languages | Python · JavaScript · TypeScript · Go |
+| Languages | Python · JavaScript · TypeScript · Go · PowerShell |
 | Web & desktop | React · Vite · Tailwind CSS · Electron |
 | Automation & integration | n8n · Playwright · REST APIs · Webhooks · DeepSeek API |
 | Data & CRM | SQL · PostgreSQL · SQLite · Baserow · Airtable · Chatwoot |
