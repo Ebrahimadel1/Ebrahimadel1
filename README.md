@@ -38,7 +38,7 @@ Some work is private or confidential. Public examples and sanitized case studies
 
 ## Public portfolio demonstrations
 
-These independent, privacy-safe examples use synthetic data and do not connect to any production systems.
+Automation examples use synthetic data; Drift and NAJM are original screenshot tours. None of these showcases connects to production systems.
 
 | Demonstration | Focus |
 | :--- | :--- |
@@ -47,8 +47,8 @@ These independent, privacy-safe examples use synthetic data and do not connect t
 | [Filter Transfer Lab](https://github.com/Ebrahimadel1/view-filter-transfer-demo) | Data mapping, allowlisted filter conversion and validation |
 | [La3eb — Football Platform](https://github.com/Ebrahimadel1/la3eb-football-platform-demo) | Football pitches, match reservations, team requests and a simulated owner view |
 | [Athary — Learning Platform](https://github.com/Ebrahimadel1/athary-learning-demo) | Course discovery, lesson progress and simulated certificate verification |
-| [Drift — Media Engine](https://github.com/Ebrahimadel1/drift-media-demo) | Desktop media queue simulation, history and preferences |
-| [NAJM — Football Learning](https://github.com/Ebrahimadel1/najm-learning-demo) | Arabic learning levels, quizzes, points and a simulated parent view |
+| [Drift — Media Engine](https://github.com/Ebrahimadel1/drift-media-demo) · [Original screenshots](https://ebrahimadel1.github.io/drift-media-demo/) | Original desktop queue and history screens; visual tour |
+| [NAJM — Football Learning](https://github.com/Ebrahimadel1/najm-learning-demo) · [Original screenshots](https://ebrahimadel1.github.io/najm-learning-demo/) | Original Arabic homepage, learning levels, lesson catalog and quiz; visual tour |
 
 ## Technical toolkit
 
