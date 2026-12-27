@@ -30,6 +30,7 @@ I'm a software engineer with a focus on solving business problems through softwa
 | Multi-tenant ERP SaaS | Go-based business software with PostgreSQL, Docker, API integrations, webhooks and n8n workflow automation |
 | Sports booking platform | React and Supabase application with field booking, account and management interfaces |
 | Learning platform | React and Supabase course discovery, lesson viewing and role-specific dashboard modules |
+| NAJM — football learning platform | Next.js and PostgreSQL (Prisma) application with structured lessons, quizzes, progress tracking and a content administration dashboard — in development |
 | Desktop applications | Electron and React desktop software with local data storage and browser integration |
 | Intelligent assistant | Exploring a self-hosted assistant for task execution and workflow automation — **in development** |
 
@@ -50,9 +51,9 @@ These independent, privacy-safe examples use synthetic data and do not connect t
 | Category | Technologies |
 | :--- | :--- |
 | Languages | Python · JavaScript · TypeScript · Go · PowerShell |
-| Web & desktop | React · Vite · Tailwind CSS · Electron |
+| Web & desktop | React · Next.js · Vite · Tailwind CSS · Electron |
 | Automation & integration | n8n · Playwright · REST APIs · Webhooks · DeepSeek API |
-| Data & CRM | SQL · PostgreSQL · SQLite · Baserow · Airtable · Chatwoot |
+| Data & CRM | SQL · PostgreSQL · Prisma · SQLite · Baserow · Airtable · Chatwoot |
 | Engineering tools | Git · GitHub Actions · Docker · Linux |
 
 ## Engineering priorities
