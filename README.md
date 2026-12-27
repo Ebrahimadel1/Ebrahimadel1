@@ -27,7 +27,7 @@ I'm a software engineer with a focus on solving business problems through softwa
 | Booking synchronization service | Python-based API integrations, data mapping, local state and automated synchronization |
 | Browser automation | Playwright-based data synchronization and operational tools |
 | Review management | AI-assisted review replies through DeepSeek API, with automated synchronization of customer ratings and comments into Baserow |
-| Multi-tenant ERP SaaS | Go-based business software with PostgreSQL, Docker and workflow integrations |
+| Multi-tenant ERP SaaS | Go-based business software with PostgreSQL, Docker, API integrations, webhooks and n8n workflow automation |
 | Sports booking platform | React and Supabase application with field booking, account and management interfaces |
 | Learning platform | React and Supabase course discovery, lesson viewing and role-specific dashboard modules |
 | Desktop applications | Electron and React desktop software with local data storage and browser integration |
