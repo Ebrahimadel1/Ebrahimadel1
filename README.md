@@ -33,6 +33,16 @@ I'm a software engineer with a focus on solving business problems through softwa
 
 Some work is private or confidential. Public examples and sanitized case studies will be added where appropriate.
 
+## Public portfolio demonstrations
+
+These independent, privacy-safe examples use synthetic data and do not connect to any production systems.
+
+| Demonstration | Focus |
+| :--- | :--- |
+| [AI Review Workflow](https://github.com/Ebrahimadel1/ai-review-workflow-demo) | Mock reply provider, approval workflow and repeat-safe simulated synchronization |
+| [Tour Dispatch Lab](https://github.com/Ebrahimadel1/tour-dispatch-report-demo) | Recipient-specific reporting, scheduling logic and simulated delivery |
+| [Filter Transfer Lab](https://github.com/Ebrahimadel1/view-filter-transfer-demo) | Data mapping, allowlisted filter conversion and validation |
+
 ## Technical toolkit
 
 | Category | Technologies |
