@@ -1,16 +1,52 @@
-## Hi there 👋
+<h1 align="center">Ibrahim Adel</h1>
+<p align="center"><strong>Software Engineer</strong> · Business & AI Automation</p>
+<p align="center">Building practical software, connected systems and intelligent workflows.</p>
 
-<!--
-**Ebrahimadel1/Ebrahimadel1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a software engineer with a focus on solving business problems through software development and automation. My work spans full-stack applications, desktop software, API integrations and browser automation, with a particular interest in reliable, end-to-end business workflows.
+
+## What I build
+
+| Engineering area | Focus |
+| :--- | :--- |
+| **Business & AI Automation** | Workflow orchestration, booking operations, CRM integrations and AI-assisted processes |
+| **Full-Stack Development** | Web applications, dashboards, APIs and database-backed systems |
+| **Desktop Development** | Business management tools and desktop utilities |
+| **Browser & System Automation** | Browser-based integrations, scheduled tasks, extensions and data processing |
+
+## Selected engineering work
+
+| Project area | What it involves |
+| :--- | :--- |
+| Tourism booking automation | Processing reservations and updates, normalizing data and coordinating operational workflows |
+| Customer communication | Connecting CRM, databases and messaging workflows |
+| Browser automation | Playwright-based data synchronization and operational tools |
+| Review management | Automating review collection and organization |
+| Desktop business software | Building practical applications for business operations |
+| Intelligent assistant | Exploring a self-hosted assistant for task execution and workflow automation — **in development** |
+
+Some work is private or confidential. Public examples and sanitized case studies will be added where appropriate.
+
+## Technical toolkit
+
+| Category | Technologies |
+| :--- | :--- |
+| Languages | Python · JavaScript · TypeScript · Go |
+| Web & desktop | React · Vite · Tailwind CSS · Electron |
+| Automation & integration | n8n · Playwright · REST APIs · Webhooks |
+| Data & CRM | SQL · Baserow · Airtable · Chatwoot |
+| Engineering tools | Git · GitHub Actions · Docker · Linux |
+
+## Engineering priorities
+
+- Understand the business problem before choosing the technology.
+- Build maintainable workflows with validation and error handling.
+- Document integrations and architecture clearly.
+- Respect privacy and protect credentials and operational data.
+
+---
+
+<p align="center">Open to freelance software engineering and automation collaborations.</p>
